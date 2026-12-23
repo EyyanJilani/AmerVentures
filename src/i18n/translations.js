@@ -31,7 +31,7 @@ const en = {
     about: {
       title: 'About & Contact | Amer Venture L.L.C-FZ, Dubai',
       description:
-        'Amer Venture L.L.C-FZ, Meydan Free Zone License No. 2415626.01. Visit us at Meydan Grandstand, Nad Al Sheba, Dubai, or call +971 50 906 9414 / WhatsApp +971 56 270 8802.',
+        'Amer Venture L.L.C-FZ, Meydan Free Zone License No. 2415626.01. Visit us at Meydan Grandstand, Nad Al Sheba, Dubai, or call +971 4 529 9343 / WhatsApp +971 56 270 8802.',
     },
   },
   home: {
@@ -348,7 +348,7 @@ const ar = {
     about: {
       title: 'من نحن والتواصل | عامر فينتشر ش.ذ.م.م - منطقة حرة، دبي',
       description:
-        'عامر فينتشر ش.ذ.م.م - منطقة حرة، رخصة ميدان - المنطقة الحرة رقم 2415626.01. تفضّل بزيارتنا في ميدان جراند ستاند، ند الشبا، دبي، أو اتصل على ‎+971 50 906 9414، واتساب ‎+971 56 270 8802.',
+        'عامر فينتشر ش.ذ.م.م - منطقة حرة، رخصة ميدان - المنطقة الحرة رقم 2415626.01. تفضّل بزيارتنا في ميدان جراند ستاند، ند الشبا، دبي، أو اتصل على ‎+971 4 529 9343، واتساب ‎+971 56 270 8802.',
     },
   },
   home: {
